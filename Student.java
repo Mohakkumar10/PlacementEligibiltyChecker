@@ -1,8 +1,9 @@
+
 public class Student {
-    private String name;
-    private int rollNo;
-    private double cgpa;
-    private int backlogs;
+    private final String name;
+    private final int rollNo;
+    private final double cgpa;
+    private final int backlogs;
 
     public Student(String name, int rollNo, double cgpa, int backlogs) {
         this.name = name;
@@ -11,13 +12,24 @@ public class Student {
         this.backlogs = backlogs;
     }
 
-    public String getName() { return name; }
-    public int getRollNo() { return rollNo; }
-    public double getCgpa() { return cgpa; }
-    public int getBacklogs() { return backlogs; }
+    public String getName() {
+        return name;
+    }
+
+    public int getRollNo() {
+        return rollNo;
+    }
+
+    public double getCgpa() {
+        return cgpa;
+    }
+
+    public int getBacklogs() {
+        return backlogs;
+    }
 
     public void display() {
-        System.out.printf("%d | %s | %.2f | %d%n",
+        System.out.printf("%-12d %-22s %-10.2f %-10d%n",
                 rollNo, name, cgpa, backlogs);
     }
 }

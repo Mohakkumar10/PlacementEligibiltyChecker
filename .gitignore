@@ -1,0 +1,7 @@
+*.class
+target/
+classpath.txt
+.env
+.DS_Store
+.idea/
+.vscode/

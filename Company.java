@@ -1,7 +1,8 @@
+
 public class Company {
-    private String name;
-    private double minCgpa;
-    private int maxBacklogs;
+    private final String name;
+    private final double minCgpa;
+    private final int maxBacklogs;
 
     public Company(String name, double minCgpa, int maxBacklogs) {
         this.name = name;
@@ -9,7 +10,15 @@ public class Company {
         this.maxBacklogs = maxBacklogs;
     }
 
-    public String getName() { return name; }
-    public double getMinCgpa() { return minCgpa; }
-    public int getMaxBacklogs() { return maxBacklogs; }
+    public String getName() {
+        return name;
+    }
+
+    public double getMinCgpa() {
+        return minCgpa;
+    }
+
+    public int getMaxBacklogs() {
+        return maxBacklogs;
+    }
 }
